@@ -1112,7 +1112,7 @@
   },
   {
     "name": "Fernbird",
-    "scientificName": "Bowdleria punctata",
+    "scientificName": "Poodytes punctatus",
     "teReoName": "Mātātā",
     "origin": "Endemic",
     "rarity": "Locally common",
@@ -1443,6 +1443,36 @@
     "weight": {
       "type": "value",
       "value": 4300
+    }
+  },
+  {
+    "name": "Red-Crowned Parakeet",
+    "scientificName": "Cyanoramphus novaezelandiae",
+    "nzBirdName": "red-crowned-parakeet-kakariki",
+    "teReoName": "Kākāriki",
+    "origin": "Endemic",
+    "rarity": "Locally common",
+    "size": {
+      "type": "gendered",
+      "male": {
+        "type": "value",
+        "value": 28
+      },
+      "female": {
+        "type": "value",
+        "value": 25
+      }
+    },
+    "weight": {
+      "type": "gendered",
+      "male": {
+        "type": "value",
+        "value": 28
+      },
+      "female": {
+        "type": "value",
+        "value": 70
+      }
     }
   }
 ]

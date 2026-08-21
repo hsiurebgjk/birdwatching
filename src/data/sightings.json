@@ -69,8 +69,7 @@
     "name": "New Zealand Dabchick",
     "location": "Puketutu Island",
     "rating": 2,
-    "comment": "Super small and good looking",
-    "isNew": true
+    "comment": "Super small and good looking"
   },
   {
     "name": "Australasian Gannet",
@@ -442,7 +441,20 @@
     "name": "Little Shag",
     "location": "Puketutu Island",
     "rating": 1,
-    "comment": "A small beak",
+    "comment": "A small beak"
+  },
+  {
+    "name": "Red-Crowned Parakeet",
+    "location": "Shakespear Regional Park",
+    "rating": 2,
+    "comment": "Its Te Reo name means Green",
+    "isNew": true
+  },
+  {
+    "name": "Fernbird",
+    "location": "Shakespear Regional Park",
+    "rating": 5,
+    "comment": "You'll hear it before you see it.",
     "isNew": true
   }
 ]
