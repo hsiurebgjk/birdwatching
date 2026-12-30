@@ -1509,5 +1509,26 @@
         "value": 340
       }
     }
+  },
+  {
+    "name": "Sharp-Tailed Sandpiper",
+    "scientificName": "Calidris acuminata",
+    "origin": "Arctic migrant",
+    "rarity": "Uncommon",
+    "size": {
+      "type": "value",
+      "value": 21
+    },
+    "weight": {
+      "type": "gendered",
+      "male": {
+        "type": "value",
+        "value": 75
+      },
+      "female": {
+        "type": "value",
+        "value": 60
+      }
+    }
   }
 ]

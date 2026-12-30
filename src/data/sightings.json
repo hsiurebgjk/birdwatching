@@ -468,5 +468,12 @@
     "rating": 3,
     "comment": "Very cool with the wind in their feathers",
     "isNew": true
+  },
+  {
+    "name": "Sharp-Tailed Sandpiper",
+    "location": "Ambury Regional Park",
+    "rating": 3,
+    "comment": "All shore birds look the same 😢",
+    "isNew": true
   }
 ]
