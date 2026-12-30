@@ -1,10 +1,14 @@
 {
-  "Miranda Shorebird Center": {
+  "Pukorokoro Shorebird Center": {
     "latitude": -37.18268,
     "longitude": 175.3209
   },
   "Pakini Hepi Pond": {
     "latitude": -36.872371,
     "longitude": 174.883088
+  },
+  "Piako River": {
+    "latitude": -37.198355,
+    "longitude": 175.507536
   }
 }

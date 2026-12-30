@@ -187,13 +187,13 @@
   },
   {
     "name": "Pacific Golden Plover",
-    "location": "Miranda Shorebird Center",
+    "location": "Pukorokoro Shorebird Center",
     "rating": 1,
     "comment": "Golden bird that turns black during the mating season"
   },
   {
     "name": "Banded Dotterel",
-    "location": "Miranda Shorebird Center",
+    "location": "Pukorokoro Shorebird Center",
     "rating": 0,
     "comment": "It has a neck beard"
   },
@@ -385,7 +385,7 @@
   },
   {
     "name": "Skylark",
-    "location": "Miranda Shorebird Center",
+    "location": "Pukorokoro Shorebird Center",
     "rating": 2,
     "comment": "Crazy display flight where they fly straight up in the air and sing all the way down"
   },
@@ -421,7 +421,7 @@
   },
   {
     "name": "Whimbrel",
-    "location": "Miranda Shorebird Center",
+    "location": "Pukorokoro Shorebird Center",
     "rating": 3,
     "comment": "Only 70 migrate to NZ per year!"
   },
@@ -447,14 +447,26 @@
     "name": "Red-Crowned Parakeet",
     "location": "Shakespear Regional Park",
     "rating": 2,
-    "comment": "Its Te Reo name means Green",
-    "isNew": true
+    "comment": "Its Te Reo name means Green"
   },
   {
     "name": "Fernbird",
     "location": "Shakespear Regional Park",
     "rating": 5,
-    "comment": "You'll hear it before you see it.",
+    "comment": "You'll hear it before you see it."
+  },
+  {
+    "name": "Glossy Ibis",
+    "location": "Piako River",
+    "rating": 5,
+    "comment": "Amazing colours",
+    "isNew": true
+  },
+  {
+    "name": "Catt;e Egret",
+    "location": "Piako River",
+    "rating": 3,
+    "comment": "Very cool with the wind in their feathers.",
     "isNew": true
   }
 ]

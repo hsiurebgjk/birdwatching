@@ -1474,5 +1474,40 @@
         "value": 70
       }
     }
+  },
+  {
+    "name": "Glossy Ibis",
+    "scientificName": "Plegadis falcinellus",
+    "origin": "Australian vagrant",
+    "rarity": "Rare",
+    "size": {
+      "type": "value",
+      "value": 60
+    },
+    "weight": {
+      "type": "value",
+      "value": 500
+    }
+  },
+  {
+    "name": "Cattle Egret",
+    "scientificName": "Ardea ibis",
+    "origin": "Australian migrant",
+    "rarity": "Uncommon",
+    "size": {
+      "type": "value",
+      "value": 50
+    },
+    "weight": {
+      "type": "gendered",
+      "male": {
+        "type": "value",
+        "value": 390
+      },
+      "female": {
+        "type": "value",
+        "value": 340
+      }
+    }
   }
 ]
