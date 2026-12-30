@@ -453,7 +453,7 @@
     "name": "Fernbird",
     "location": "Shakespear Regional Park",
     "rating": 5,
-    "comment": "You'll hear it before you see it."
+    "comment": "You'll hear it before you see it"
   },
   {
     "name": "Glossy Ibis",
@@ -463,10 +463,10 @@
     "isNew": true
   },
   {
-    "name": "Catt;e Egret",
+    "name": "Cattle Egret",
     "location": "Piako River",
     "rating": 3,
-    "comment": "Very cool with the wind in their feathers.",
+    "comment": "Very cool with the wind in their feathers",
     "isNew": true
   }
 ]
